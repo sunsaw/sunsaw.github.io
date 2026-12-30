@@ -26,11 +26,11 @@ h1{font-size:clamp(34px,6vw,52px);font-weight:800}.top p{margin:8px 0 0;max-widt
 <div class="top"><div class="w"><div><h1>Diamond tools in stock in Virginia</h1><p>Please include the item code with your order. If you don’t see what you need, or want high-resolution photos, contact us.</p></div><p id="fresh" role="status">Loading stock…</p></div></div>
 <style>
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}.bar .w{padding-block:12px;display:grid;gap:10px}
-.r{display:flex;gap:14px;align-items:center;flex-wrap:wrap}#q{flex:1 1 240px;height:46px;font:inherit;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
+.r{display:flex;gap:14px;align-items:center;flex-wrap:wrap}#q{flex:1 1 180px;height:46px;font:inherit;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
 label.c{display:flex;gap:8px;align-items:center;min-height:44px}label.c input{width:20px;height:20px;accent-color:#c8201a}
 nav{display:flex;gap:6px;overflow-x:auto}nav a{flex:none;padding:9px 14px;text-decoration:none;font-weight:600;background:var(--field);border-radius:4px}nav a:hover{color:var(--red)}
 </style>
-<div class="bar"><div class="w"><div class="r"><input id="q" type="search" placeholder="Item code or product, e.g. ATL6" aria-label="Search inventory" autocomplete="off"><label class="c"><input type="checkbox" id="only"> In stock only</label></div><nav id="nav" aria-label="Categories"></nav></div></div>
+<div class="bar"><div class="w"><div class="r"><input id="q" type="search" placeholder="Item code or product" aria-label="Search inventory" autocomplete="off"><label class="c"><input type="checkbox" id="only"> In stock only</label></div><nav id="nav" aria-label="Categories"></nav></div></div>
 <style>
 main{padding-bottom:60px}h2{font-size:40px;font-weight:800;padding-top:44px}.intro{color:var(--mute);font-size:15px;margin:10px 0 0;max-width:80ch}
 section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px 32px;padding-block:28px;border-bottom:1px solid var(--line)}
@@ -41,7 +41,11 @@ td:first-child{font-weight:600}th:last-child,td:last-child{text-align:end;paddin
 .o td{color:var(--mute)}.o td:first-child{color:var(--ink)}.o .qty{color:var(--red);font-weight:700;font-size:15px}.sale{background:#c8201a;color:#fff;font-size:13px;padding:1px 6px;border-radius:3px;margin-left:7px;font-weight:600}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 14px;font-size:14px;margin:14px 0 0}dt{color:var(--mute)}dd{margin:0}
 #none{padding:40px 0}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute)}[hidden]{display:none!important}
-@media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}.ph{flex-direction:row}.ph img{width:130px;max-height:130px}table{font-size:14px}th,td{padding-right:10px}td:first-child,th:first-child{position:sticky;left:0;background:var(--bg)}h2{font-size:34px}}
+@media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}.ph{flex-direction:row}.ph img{width:130px;max-height:130px}table{font-size:14px}th,td{padding-right:10px}h2{font-size:34px}}
+@media(max-width:700px){table,thead,tbody{display:block}tr{display:flex;flex-wrap:wrap;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}tr::before{content:"";flex:0 0 100%;order:4}
+th,td{padding:0;border:0;white-space:normal}td:first-child,th:first-child{position:static;order:1;flex:1 1 0;font-size:16px}
+.qty{order:2;flex:0 0 auto;text-align:end;padding-left:10px}td.qty{font-weight:600;font-size:17px}.price{order:3;flex:0 0 92px;text-align:end}
+.sp{order:5;font-size:14px;color:var(--mute)}td.sp{color:var(--ink)}.o td.sp{color:var(--mute)}.sp+.sp::before{content:"\00b7";color:var(--mute);margin:0 6px}th.sp{font-size:13px}th:first-child{font-size:13px}}
 </style>
 <main class="w" id="list"></main><p class="w" id="none" hidden>No matching items. Try a shorter code, or call 703-401-0339.</p>
 <footer><div class="w">Thank you for your business! Factory: <a href="https://www.diasaw.com">www.diasaw.com</a></div></footer>
@@ -55,9 +59,9 @@ function build(cat){let g;
   if(s.group!==g){g=s.group;const h=el('h2','',g);h.id=g.toLowerCase();const box=el('div');box.append(h);if(cat.intro[g])box.append(notes(cat.intro[g]));$('list').append(box);heads[g]={box,n:0};const a=el('a','',g);a.href='#'+h.id;$('nav').append(a)}
   const sec=el('section'),ph=el('div','ph'),b=el('div'),sc=el('div','scroll'),t=el('table'),hr=el('tr'),th=el('thead'),tb=el('tbody');
   for(const[f,w,h]of s.imgs){const i=el('img');i.loading='lazy';i.width=w;i.height=h;i.alt=s.title;i.src='img/'+f;ph.append(i)}
-  for(const c of['Item code',...s.cols,'In stock'])hr.append(el('th','',c));th.append(hr);
+  for(const c of['Item code',...s.cols,'In stock'])hr.append(el('th',c==='In stock'?'qty':c==='Item code'?'':'sp',c));th.append(hr);
   const S={sec,g,n:0};secs.push(S);
-  for(const[sku,sale,...v]of s.items){const r=el('tr'),c=el('td','',sku),q=el('td','qty','…');if(sale)c.append(el('span','sale','Sale'));r.append(c);v.forEach(x=>r.append(el('td','',x)));r.append(q);tb.append(r);rows.push({r,q,k:norm(sku),S,t:loose(sku),full:loose(sku+s.title+g+v.join('')),qty:null})}
+  for(const[sku,sale,...v]of s.items){const r=el('tr'),c=el('td','',sku),q=el('td','qty','…');if(sale)c.append(el('span','sale','Sale'));r.append(c);v.forEach(x=>r.append(el('td','sp',x)));r.append(q);tb.append(r);rows.push({r,q,k:norm(sku),S,t:loose(sku),full:loose(sku+s.title+g+v.join('')),qty:null})}
   t.append(th,tb);sc.append(t);b.append(el('h3','',s.title),sc);if(s.notes.length)b.append(notes(s.notes));sec.append(ph,b);$('list').append(sec)}}
 function filter(){const w=$('q').value.trim().split(/\s+/).map(loose).filter(Boolean),only=$('only').checked;let any=0;
  secs.forEach(s=>s.n=0);for(const g in heads)heads[g].n=0;
@@ -69,6 +73,6 @@ async function stock(){try{const r=await fetch('stock.json?t='+Math.floor(Date.n
  for(const x of rows){const q=d.q[x.k];x.qty=Number.isFinite(q)?q:null;x.q.textContent=x.qty===null?'Ask us':x.qty?x.qty.toLocaleString('en-US'):'Out of stock';x.r.className=x.qty===0?'o':''}
  when=new Date(d.updated);filter()}catch{failed=true;if(!when)rows.forEach(x=>x.q.textContent='Ask us')}fresh()}
 $('q').addEventListener('input',filter);$('only').addEventListener('change',filter);
-(async()=>{try{build(await(await fetch('catalog.json')).json())}catch{$('fresh').textContent='The list could not load. Please reload the page.';return}
+(async()=>{try{build(await(await fetch('catalog.json',{cache:'no-cache'})).json())}catch{$('fresh').textContent='The list could not load. Please reload the page.';return}
  await stock();if(location.hash)$(location.hash.slice(1))?.scrollIntoView();setInterval(stock,3e5);setInterval(fresh,6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)stock()})})();
 }</script></body></html>
