@@ -23,7 +23,7 @@
 ],
 [
 "Vacuum Type",
-"Best for marble, quartz, dekton, and any soft materials. Fastest shaping speed. Even wearing."
+"Best for marble, quartz, Dekton, and soft materials. Fastest shaping speed. Even wearing."
 ]
 ]
 },
@@ -316,7 +316,7 @@
 ],
 [
 "Features",
-"Super premium quality. Patterned diamond grits for balanced and faster cutting. Constant speed of cutting. V-slot on diamond segments for cutting faster and harder natural stones"
+"Super premium quality. Patterned diamond grits for balanced and faster cutting. Constant speed of cutting. V-slot on diamond segments for cutting faster and harder natural stones."
 ],
 [
 "Arbor",
@@ -385,7 +385,7 @@
 ],
 [
 "Features",
-"Super premium quality. Patterned diamond grits for balanced and faster cutting. Constant speed of cutting. V-slot on diamond segments for cutting faster and harder natural stones"
+"Super premium quality. Patterned diamond grits for balanced and faster cutting. Constant speed of cutting. V-slot on diamond segments for cutting faster and harder natural stones."
 ],
 [
 "Arbor",
@@ -470,6 +470,15 @@
 "3.2mm",
 "Premium",
 "1,200-1,400"
+],
+[
+"PMT1825",
+0,
+"18\"",
+"25mm",
+"-",
+"Premium",
+"1,000-1,200"
 ]
 ],
 "notes": [
@@ -670,6 +679,15 @@
 "12,000"
 ],
 [
+"ATL518",
+0,
+"5-1/8\"",
+"8mm",
+"2.4mm",
+"Standard",
+"-"
+],
+[
 "ATL6",
 0,
 "6\"",
@@ -706,6 +724,15 @@
 "12,000"
 ],
 [
+"ATL518S",
+0,
+"5-1/8\"",
+"8mm",
+"2.4mm",
+"High Speed",
+"-"
+],
+[
 "ATL6S",
 0,
 "6\"",
@@ -730,7 +757,7 @@
 ],
 [
 "Features",
-"High Speed version has a special diamond bond for faster cutting"
+"High Speed version has a special diamond bond for faster cutting."
 ],
 [
 "Arbor",
@@ -781,7 +808,7 @@
 ],
 [
 "Features",
-"Premium Cutting Performance and Longer life span"
+"Premium cutting performance and longer life."
 ],
 [
 "Arbor",
@@ -841,7 +868,7 @@
 ],
 [
 "Features",
-"Ideal for cutting quartzite and other hard materials Side segments help protect the main segments and extended blade life Can be used for edge grinding when mounted with a flange"
+"Ideal for cutting quartzite and other hard materials. Side segments help protect the main segments and extend blade life. Can be used for edge grinding when mounted with a flange."
 ],
 [
 "Arbor",
@@ -914,7 +941,7 @@
 ],
 [
 "Features",
-"Able to handle both cutting and grinding"
+"Able to handle both cutting and grinding."
 ],
 [
 "Arbor",
@@ -947,7 +974,16 @@
 "26.5mm",
 "1.7mm",
 "W/ Flange",
-"15,000"
+"12,000"
+],
+[
+"GLT5N",
+0,
+"5\"",
+"26.5mm",
+"1.7mm",
+"W/O Flange",
+"12,000"
 ]
 ],
 "notes": [
@@ -965,7 +1001,7 @@
 ],
 [
 "Features",
-"Cut-and-grind blade designed for porcelain and tile Wide segment design for extended blade life."
+"Cut-and-grind blade designed for porcelain and tile. Wide segment design for extended blade life."
 ],
 [
 "Arbor",
@@ -1046,7 +1082,7 @@
 ],
 [
 "Features",
-"Underprotection for deep cutting and reduces damages on the core. More smooth cutting surface"
+"Undercut protection for deep cutting reduces damage to the core. Smoother cutting surface."
 ],
 [
 "Arbor",
@@ -1103,7 +1139,7 @@
 ],
 [
 "Features",
-"Taller segments for longer life time"
+"Taller segments for longer life."
 ],
 [
 "Arbor",
@@ -1144,7 +1180,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble, Dekton, Porcelain/Tile (less than 10mm)"
+"Granite, Engineered Stone, Marble, Dekton, Porcelain/Tile (less than 10mm)"
 ],
 [
 "Machines",
@@ -1152,7 +1188,7 @@
 ],
 [
 "Features",
-"Reinforced core for stable cutting and prevents wobbling. Optimized segment design for faster cutting"
+"Reinforced core for stable cutting and prevents wobbling. Optimized segment design for faster cutting."
 ],
 [
 "Arbor",
@@ -1230,7 +1266,7 @@
 "10mm",
 "1.4mm",
 "Reinforced Core",
-"8,600"
+"6,100"
 ]
 ],
 "notes": [
@@ -1240,7 +1276,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble, Dekton, Porcelain/Tile (less than 10mm)"
+"Granite, Engineered Stone, Marble, Dekton, Porcelain/Tile (less than 10mm)"
 ],
 [
 "Machines",
@@ -1248,7 +1284,7 @@
 ],
 [
 "Features",
-"Reinforced core for stable cutting and prevents wobbling. Optimized segment design for faster cutting"
+"Reinforced core for stable cutting and prevents wobbling. Optimized segment design for faster cutting."
 ],
 [
 "Arbor",
@@ -1313,7 +1349,7 @@
 ],
 [
 "Features",
-"Smooth cutting with minimal chipping. Tear-drop slots improve cooling and reduce vibration, enabling cleaner, more stable cuts"
+"Smooth cutting with minimal chipping. Tear-drop slots improve cooling and reduce vibration, enabling cleaner, more stable cuts."
 ],
 [
 "Arbor",
@@ -1374,7 +1410,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -1382,7 +1418,7 @@
 ],
 [
 "Features",
-"Round cutting (not for straight cutting), long side protection for longer life time. Vacuum brazed version is suitable for faster cutting and optimal for marble material."
+"Round cutting (not for straight cutting), long side protection for longer life. Vacuum brazed version is suitable for faster cutting and optimal for marble material."
 ],
 [
 "Arbor",
@@ -1430,7 +1466,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -1438,7 +1474,7 @@
 ],
 [
 "Features",
-"Suitable for deep straight cutting thick materials."
+"Suitable for deep, straight cuts in thick materials."
 ],
 [
 "Arbor",
@@ -1534,7 +1570,7 @@
 ],
 [
 "Features",
-"V-slot for Faster cutting for harder stone. Side protection provides faster and deeper cutting."
+"V-slot for faster cutting for harder stone. Side protection provides faster and deeper cutting."
 ],
 [
 "Arbor",
@@ -1621,7 +1657,7 @@
 ],
 [
 "Features",
-"Electroplated offers clean and precise cutting but less life time than vacuum brazed."
+"Electroplated offers clean and precise cutting but a shorter life than vacuum brazed."
 ],
 [
 "Arbor",
@@ -1663,7 +1699,7 @@
 "18mm",
 "1mm",
 "Cut+Grind",
-"15,000"
+"12,000"
 ]
 ],
 "notes": [
@@ -1681,7 +1717,7 @@
 ],
 [
 "Features",
-"Electroplated offers clean and precise cutting but less life time than vacuum brazed."
+"Electroplated offers clean and precise cutting but a shorter life than vacuum brazed."
 ],
 [
 "Arbor",
@@ -1755,7 +1791,7 @@
 },
 {
 "group": "Cutting",
-"title": "Tuck point Blade",
+"title": "Tuck Point Blade",
 "cols": [
 "Diameter",
 "Width",
@@ -1801,6 +1837,15 @@
 "13,700"
 ],
 [
+"PLT4.5T",
+0,
+"4.5\"",
+"7mm",
+"4.5mm",
+"Turbo",
+"13,000"
+],
+[
 "PLT5T",
 0,
 "5\"",
@@ -1826,7 +1871,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -1898,6 +1943,24 @@
 "50mm",
 "15",
 "41mm",
+"Medium",
+"W/ Resin"
+],
+[
+"DWR2CT",
+0,
+"50mm",
+"-",
+"51mm",
+"Coarse",
+"W/ Resin"
+],
+[
+"DWR2MT",
+0,
+"50mm",
+"-",
+"51mm",
 "Medium",
 "W/ Resin"
 ],
@@ -2008,7 +2071,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -2016,7 +2079,7 @@
 ],
 [
 "Features",
-"Used for truing vanity sink cut-outs and 90 degree side grinding. Resin filled will stable the grinding and segmented is for aggressive stock removal."
+"Used for truing vanity sink cut-outs and 90 degree side grinding. Resin filled gives more stable grinding; segmented is for aggressive stock removal."
 ],
 [
 "Thread",
@@ -2095,7 +2158,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -2103,7 +2166,7 @@
 ],
 [
 "Features",
-"The unique curved segmented design gives a professional look and performance"
+"The unique curved segmented design gives a professional look and performance."
 ],
 [
 "Thread",
@@ -2164,7 +2227,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -2172,7 +2235,7 @@
 ],
 [
 "Features",
-"Continuous rim drum wheel features long life and smooth grinding Water holes are drilled on the side for wet use"
+"Continuous rim drum wheel features long life and smooth grinding. Water holes are drilled on the side for wet use."
 ],
 [
 "Thread",
@@ -2233,7 +2296,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite"
+"Granite, Engineered Stone, Quartzite"
 ],
 [
 "Machines",
@@ -2241,7 +2304,7 @@
 ],
 [
 "Features",
-"Offers smooth and chip-free grinding. Easy to operate due to the bearing on the top of the drum wheel"
+"Offers smooth and chip-free grinding. Easy to operate due to the bearing on the top of the drum wheel."
 ],
 [
 "Thread",
@@ -2334,7 +2397,7 @@
 ],
 [
 "Features",
-"Excellent for marble and limestone, Fast and smooth cutting with all diamonds exposed on the surface"
+"Excellent for marble and limestone. Fast and smooth cutting with all diamonds exposed on the surface."
 ],
 [
 "Thread",
@@ -2426,7 +2489,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2434,7 +2497,7 @@
 ],
 [
 "Features",
-"Resin filled for less chipping and balanced grinding. Segmented for more aggressive. 8 holes for dust extraction and aluminum body for lighter weight."
+"Resin filled for less chipping and balanced grinding. Segmented for more aggressive grinding. 8 holes for dust extraction and aluminum body for lighter weight."
 ],
 [
 "Thread",
@@ -2495,7 +2558,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
@@ -2503,7 +2566,7 @@
 ],
 [
 "Features",
-"Features a unique design that has two rows of turbo segments stacked together for a longer lifetime."
+"Features a unique design that has two rows of turbo segments stacked together for a longer life."
 ],
 [
 "Thread",
@@ -2556,7 +2619,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2564,7 +2627,7 @@
 ],
 [
 "Features",
-"Suitable for grinding curved surfaces, Lightweight aluminum body for easier use."
+"Suitable for grinding curved surfaces. Lightweight aluminum body for easier use."
 ],
 [
 "Thread",
@@ -2689,7 +2752,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2697,7 +2760,7 @@
 ],
 [
 "Features",
-"Professional grade resin-infilled cup wheel with an excellent fast and chip-free grinding Flat style steel body reduces the overall weight of the cup wheel"
+"Professional grade resin-infilled cup wheel with excellent fast and chip-free grinding. Flat style steel body reduces the overall weight of the cup wheel."
 ],
 [
 "Thread",
@@ -2762,7 +2825,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2770,7 +2833,7 @@
 ],
 [
 "Features",
-"Professional grade resin-infilled cup wheel with an excellent fast and chip-free grinding Flat style steel body reduces the overall weight of the cup wheel"
+"Professional grade resin-infilled cup wheel with excellent fast and chip-free grinding. Flat style steel body reduces the overall weight of the cup wheel."
 ],
 [
 "Thread",
@@ -2835,7 +2898,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2843,7 +2906,7 @@
 ],
 [
 "Features",
-"One of our best-selling grinding cup wheels for its smooth and fast grinding performance All the cup wheels go through the balance test for any wobbling and vibration"
+"One of our best-selling grinding cup wheels for its smooth and fast grinding performance. Every cup wheel is balance-tested to prevent wobbling and vibration."
 ],
 [
 "Thread",
@@ -2908,7 +2971,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2916,7 +2979,7 @@
 ],
 [
 "Features",
-"Unique diamond pattern cup wheel with resin-infilled. Excellent value for its premium quality. Designed lightweight to allow for high RPM grinding"
+"Unique diamond pattern cup wheel with resin-infilled. Excellent value for its premium quality. Designed lightweight to allow for high RPM grinding."
 ],
 [
 "Thread",
@@ -2977,7 +3040,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -2985,7 +3048,7 @@
 ],
 [
 "Features",
-"Unique diamond pattern cup wheel with resin-infilled. Lightweight profile reduces user fatigue during extended use"
+"Unique diamond pattern cup wheel with resin-infilled. Lightweight profile reduces user fatigue during extended use."
 ],
 [
 "Thread",
@@ -3050,7 +3113,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
@@ -3058,7 +3121,7 @@
 ],
 [
 "Features",
-"Best for small area such as corners grinding. Aluminum body for lightweight."
+"Best for grinding small areas such as corners. Lightweight aluminum body."
 ],
 [
 "Thread",
@@ -3111,7 +3174,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Concrete"
+"Granite, Engineered Stone, Concrete"
 ],
 [
 "Machines",
@@ -3119,7 +3182,7 @@
 ],
 [
 "Features",
-"Excellent for leveling concrete table slabs as well as milling granite, engineered stone, and quartzite Lightweight Nylon core allows for a quieter cut and can be used on lower horsepower machines"
+"Excellent for leveling concrete table slabs as well as milling granite, engineered stone, and quartzite. Lightweight nylon core allows for a quieter cut and can be used on lower horsepower machines."
 ],
 [
 "Arbor",
@@ -3208,7 +3271,7 @@
 "NV5-3",
 0,
 "5\"",
-"#50/60",
+"#80/100",
 "P3"
 ]
 ],
@@ -3219,15 +3282,15 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Marble, Porcelain/Tile"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Best suitable for grinding soft stones such as marble and limestone"
+"Best suitable for grinding soft stones such as marble and limestone."
 ],
 [
 "Arbor",
@@ -3312,11 +3375,11 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Marble, Porcelain/Tile"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -3398,7 +3461,7 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble, Quartzite"
+"Granite, Engineered Stone, Marble, Quartzite"
 ],
 [
 "Machines",
@@ -3406,7 +3469,7 @@
 ],
 [
 "Features",
-"Sintered diamond segment burr is best used in sculpturing and fine work. High concentrated diamond segment excellent for all kinds of materials"
+"Sintered diamond segment burr is best used for sculpting and fine work. Highly concentrated diamond segment is excellent for all kinds of materials."
 ],
 [
 "Shaft",
@@ -3487,11 +3550,11 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble"
+"Granite, Engineered Stone, Marble"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -3503,7 +3566,7 @@
 ],
 [
 "Max RPM",
-"6500"
+"6,500"
 ]
 ],
 "imgs": [
@@ -3572,15 +3635,15 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble"
+"Granite, Engineered Stone, Marble"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Best coring for small holes (5mm~15mm), Vacuum brazed drills faster and effective on marble and dekton"
+"Best coring for small holes (5mm~15mm), Vacuum brazed version drills faster and works well on marble and Dekton."
 ],
 [
 "Arbor",
@@ -3588,7 +3651,7 @@
 ],
 [
 "Max RPM",
-"6500"
+"6,500"
 ]
 ],
 "imgs": [
@@ -3816,11 +3879,11 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -3828,11 +3891,11 @@
 ],
 [
 "Arbor",
-"5/8\"-11 F"
+"5/8\"-11F"
 ],
 [
 "Max RPM",
-"4800~6500"
+"4,800~6,500"
 ]
 ],
 "imgs": [
@@ -3925,11 +3988,11 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -3937,11 +4000,11 @@
 ],
 [
 "Arbor",
-"5/8\"-11 F"
+"5/8\"-11F"
 ],
 [
 "Max RPM",
-"4800~6500"
+"4,800~6,500"
 ]
 ],
 "imgs": [
@@ -4106,23 +4169,23 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Porcelain/Tile, Ultra compact"
+"Granite, Engineered Stone, Porcelain/Tile, Ultra-compact"
 ],
 [
 "Machines",
-"Angle Grinder and CNC machine"
+"Angle grinder and CNC machine"
 ],
 [
 "Features",
-"Long life time, clean cutting for thin wall materials. Suitable for straight coring."
+"Long life, clean cutting for thin wall materials. Suitable for straight coring."
 ],
 [
 "Arbor",
-"5/8\"-11 F and 1/2\" Gas"
+"5/8\"-11F and 1/2\" Gas"
 ],
 [
 "Max RPM",
-"1250"
+"1,250"
 ]
 ],
 "imgs": [
@@ -4278,19 +4341,19 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Best coring performance for marble and soft materials like porcelain and dekton."
+"Best coring performance for marble, and for brittle materials like porcelain and Dekton."
 ],
 [
 "Arbor",
-"5/8\"-11 F"
+"5/8\"-11F"
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -4347,15 +4410,15 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Marble"
+"Granite, Engineered Stone, Marble"
 ],
 [
 "Machines",
-"CNC Machine"
+"CNC machine"
 ],
 [
 "Features",
-"Suitable for sink cutout and round cutting on corner and edge. Soft diamond bond. High concentrated diamond bond allows for fast and smooth cutting"
+"Suitable for sink cutout and round cutting on corner and edge. Soft diamond bond. Highly concentrated diamond bond allows for fast and smooth cutting."
 ],
 [
 "Arbor",
@@ -4363,7 +4426,7 @@
 ],
 [
 "Max RPM",
-"4500"
+"4,500"
 ]
 ],
 "imgs": [
@@ -4416,11 +4479,11 @@
 ],
 [
 "Application",
-"Granite, Engineered stone, Quartzite, Marble"
+"Granite, Engineered Stone, Quartzite, Marble"
 ],
 [
 "Machines",
-"CNC Machine"
+"CNC machine"
 ],
 [
 "Features",
@@ -4432,7 +4495,7 @@
 ],
 [
 "Max RPM",
-"4500~5500"
+"4,500~5,500"
 ]
 ],
 "imgs": [
@@ -4486,6 +4549,13 @@
 "25mm",
 "50mm",
 "Super Premium"
+],
+[
+"FNG25VM",
+0,
+"25mm",
+"50mm",
+"Super Premium"
 ]
 ],
 "notes": [
@@ -4499,7 +4569,7 @@
 ],
 [
 "Machines",
-"CNC Machine"
+"CNC machine"
 ],
 [
 "Features",
@@ -4511,7 +4581,7 @@
 ],
 [
 "Max RPM",
-"4500~5500"
+"4,500~5,500"
 ]
 ],
 "imgs": [
@@ -4891,6 +4961,15 @@
 "Rim Type"
 ],
 [
+"F-25R2",
+0,
+"F25",
+"25",
+"12.5",
+"P2(#60/80)",
+"Rim Type"
+],
+[
 "F-30r1",
 0,
 "F30",
@@ -4904,7 +4983,7 @@
 0,
 "F20",
 "23.4",
-"11,9",
+"11.9",
 "P0 (Breaker)",
 "Segmented"
 ],
@@ -5626,7 +5705,7 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -5638,7 +5717,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -5776,6 +5855,48 @@
 0,
 "4\"",
 "Buff (White)"
+],
+[
+"WP5-50",
+0,
+"5\"",
+"#50"
+],
+[
+"WP5-100",
+0,
+"5\"",
+"#100"
+],
+[
+"WP5-200",
+0,
+"5\"",
+"#200"
+],
+[
+"WP5-400",
+0,
+"5\"",
+"#400"
+],
+[
+"WP5-800",
+0,
+"5\"",
+"#800"
+],
+[
+"WP5-1500",
+0,
+"5\"",
+"#1500"
+],
+[
+"WP5-3000",
+0,
+"5\"",
+"#3000"
 ]
 ],
 "notes": [
@@ -5789,11 +5910,11 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Premium quality of wet polishing system available 3~4\" and grits from 30~3000 and Buff."
+"Premium quality of wet polishing system available 3~5\" and grits from 30~3000 and Buff."
 ],
 [
 "Arbor",
@@ -5801,7 +5922,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -5854,7 +5975,7 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -5866,7 +5987,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -5948,6 +6069,13 @@
 "5-Step"
 ],
 [
+"HP7-30",
+0,
+"4\"",
+"#30",
+"7-Step"
+],
+[
 "HP7-50",
 0,
 "4\"",
@@ -6008,11 +6136,11 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Premium quality of 3,5,7-Step wet polishing system. Light color resin for white surface."
+"Premium quality 3, 5 and 7-step polishing system for wet or dry use. Light color resin for white surface."
 ],
 [
 "Arbor",
@@ -6020,7 +6148,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6079,7 +6207,7 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -6091,7 +6219,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6149,7 +6277,7 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
@@ -6161,7 +6289,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6200,15 +6328,11 @@
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Premium quality of 3-Step wet polishing system for faster polishing time."
-],
-[
-"Arbor",
-"Velcro Back"
+"Flexible metal polishing pad for wet polishing."
 ],
 [
 "Arbor",
@@ -6265,23 +6389,23 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Suitable for pre-cutting and polishing aggressive surface. Long life time. Stable and flexible polishing. Less noise by absorbing the vibration."
+"Suitable for pre-cutting and polishing aggressive surface. Long life. Stable and flexible polishing. Less noise by absorbing the vibration."
 ],
 [
 "Arbor",
-"5/8\"-11 F"
+"5/8\"-11F"
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6318,23 +6442,23 @@
 ],
 [
 "Application",
-"Granite, Engineered stone"
+"Granite, Engineered Stone"
 ],
 [
 "Machines",
-"Angle Grinder"
+"Angle grinder"
 ],
 [
 "Features",
-"Suitable for pre-cutting and polishing aggressive surface. Long life time. Stable and flexible polishing. Less noise by absorbing the vibration."
+"Suitable for pre-cutting and polishing aggressive surface. Long life. Stable and flexible polishing. Less noise by absorbing the vibration."
 ],
 [
 "Arbor",
-"5/8\"-11 F"
+"5/8\"-11F"
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6427,6 +6551,41 @@
 "Snail Lock"
 ],
 [
+"EDPH-5-100",
+0,
+"5\"",
+"#100",
+"Snail Lock"
+],
+[
+"EDPH-5-200",
+0,
+"5\"",
+"#200",
+"Snail Lock"
+],
+[
+"EDPH-5-400",
+0,
+"5\"",
+"#400",
+"Snail Lock"
+],
+[
+"EDPH-5-800",
+0,
+"5\"",
+"#800",
+"Snail Lock"
+],
+[
+"EDPH-5-1500",
+0,
+"5\"",
+"#1500",
+"Snail Lock"
+],
+[
 "EDPS-5-50",
 0,
 "5\"",
@@ -6445,11 +6604,11 @@
 ],
 [
 "Machines",
-"CNC Machine"
+"CNC machine"
 ],
 [
 "Features",
-"Designed to eliminate scratches and polish flat edges Snail lock fitting to use on automatic edge polishing machine"
+"Designed to eliminate scratches and polish flat edges. Snail lock fitting for use on automatic edge polishing machine."
 ],
 [
 "Arbor",
@@ -6457,7 +6616,7 @@
 ],
 [
 "Max RPM",
-"4000"
+"4,000"
 ]
 ],
 "imgs": [
@@ -6566,7 +6725,7 @@
 "notes": [
 [
 "Application",
-"4 hole adapter for blade with 5/8\"-11 F thread"
+"4 hole adapter for blade with 5/8\"-11F thread"
 ]
 ],
 "imgs": [
@@ -6615,6 +6774,11 @@
 "BRG31",
 0,
 "40x10mm"
+],
+[
+"BRG-6",
+0,
+"40x10mm (Double Profiler)"
 ]
 ],
 "notes": [],
