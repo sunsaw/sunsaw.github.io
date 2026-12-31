@@ -44,10 +44,12 @@ table{border-collapse:collapse;width:100%;font-size:15px}th{font-weight:500;colo
 td:first-child{font-weight:600}th:last-child,td:last-child{text-align:end;padding-right:4px;font-variant-numeric:tabular-nums}td:last-child{font-weight:600;font-size:17px}
 .o td{color:var(--mute)}.o td:first-child{color:var(--ink)}.o .qty{color:var(--red);font-weight:700;font-size:15px}.sale{background:#c8201a;color:#fff;font-size:13px;padding:1px 6px;border-radius:3px;margin-left:7px;font-weight:600}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 14px;font-size:14px;margin:14px 0 0}dt{color:var(--mute)}dd{margin:0}
+tr.g1 td{border-bottom:2px solid var(--ink)}tr.g2 td{border-bottom:4px solid var(--ink)}
 #none{padding:40px 0}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute)}[hidden]{display:none!important}
 @media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}.ph{flex-direction:row}.ph img{width:130px;max-height:130px}table{font-size:14px}th,td{padding-right:10px}h2{font-size:34px}}
 @media(max-width:700px){table,thead,tbody{display:block}tr{display:flex;flex-wrap:wrap;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}tr::before{content:"";flex:0 0 100%;order:4}
 th,td{padding:0;border:0;white-space:normal}td:first-child,th:first-child{position:static;order:1;flex:1 1 0;font-size:16px}
+tr.g1 td,tr.g2 td{border:0}tr.g1{border-bottom:2px solid var(--ink)}tr.g2{border-bottom:4px solid var(--ink)}
 .qty{order:2;flex:0 0 auto;text-align:end;padding-left:10px}td.qty{font-weight:600;font-size:17px}.price{order:3;flex:0 0 92px;text-align:end}
 .sp{order:5;font-size:14px;color:var(--mute)}td.sp{color:var(--ink)}.o td.sp{color:var(--mute)}.sp+.sp::before{content:"\00b7";color:var(--mute);margin:0 6px}th.sp{font-size:13px}th:first-child{font-size:13px}}
 </style>
@@ -58,18 +60,23 @@ const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElemen
 const norm=s=>s.replace(/\s+/g,'').toUpperCase(),loose=s=>s.toLowerCase().replace(/[^a-z0-9.]/g,'');
 const rows=[],secs=[],heads={};let when=null,failed=false;
 const notes=a=>{const d=el('dl');for(const[k,v]of a)d.append(el('dt','',k),el('dd','',v));return d};
+// Bold lines: rows are grouped by type (Option, or the column named in "split") and by size. P1/P2/P3 are grit positions, not types.
+const parts=(L,k)=>L.reduce((n,x,i)=>n+(!i||k(x)!==k(L[i-1])),0);
+function group(S,L,s){const col=n=>s.cols.indexOf(n),o=col(s.split||'Option'),z=Math.max(col('Diameter'),col('Shape'));
+ L.forEach((x,i)=>{const v=s.items[i].slice(2),a=v[o]||'';x.ty=/^P\d$/.test(a)?'':a;x.sz=v[z]||''});
+ const a=parts(L,x=>x.ty),b=parts(L,x=>x.ty+'|'+x.sz);S.ty=a>1&&L.length/a>=1.5;S.sz=b>a&&L.length/b>=1.8}
 function build(cat){let g;
  for(const s of cat.sections){
   if(s.group!==g){g=s.group;const h=el('h2','',g);h.id=g.toLowerCase();const box=el('div');box.append(h);if(cat.intro[g])box.append(notes(cat.intro[g]));$('list').append(box);heads[g]={box,n:0};const a=el('a','',g);a.href='#'+h.id;$('nav').append(a)}
   const sec=el('section'),ph=el('div','ph'),b=el('div'),sc=el('div','scroll'),t=el('table'),hr=el('tr'),th=el('thead'),tb=el('tbody');
   for(const[f,w,h]of s.imgs){const i=el('img');i.loading='lazy';i.width=w;i.height=h;i.alt=s.title;i.src='img/'+f;ph.append(i)}
   for(const c of['Item code',...s.cols,'In stock'])hr.append(el('th',c==='In stock'?'qty':c==='Item code'?'':'sp',c));th.append(hr);
-  const S={sec,g,n:0};secs.push(S);
+  const S={sec,g,n:0},from=rows.length;secs.push(S);
   for(const[sku,sale,...v]of s.items){const r=el('tr'),c=el('td','',sku),q=el('td','qty','…');if(sale)c.append(el('span','sale','Sale'));r.append(c);v.forEach(x=>r.append(el('td','sp',x)));r.append(q);tb.append(r);rows.push({r,q,k:norm(sku),S,t:loose(sku),full:loose(sku+s.title+g+v.join('')),qty:null})}
-  t.append(th,tb);sc.append(t);b.append(el('h3','',s.title),sc);if(s.notes.length)b.append(notes(s.notes));sec.append(ph,b);$('list').append(sec)}}
-function filter(){const w=$('q').value.trim().split(/\s+/).map(loose).filter(Boolean),only=$('only').checked;let any=0;
+  group(S,rows.slice(from),s);t.append(th,tb);sc.append(t);b.append(el('h3','',s.title),sc);if(s.notes.length)b.append(notes(s.notes));sec.append(ph,b);$('list').append(sec)}}
+function filter(){const w=$('q').value.trim().split(/\s+/).map(loose).filter(Boolean),only=$('only').checked;let any=0,last=null;
  secs.forEach(s=>s.n=0);for(const g in heads)heads[g].n=0;
- for(const x of rows){const ok=w.every(p=>x.full.includes(p))&&!(only&&x.qty===0);x.r.hidden=!ok;if(ok){x.S.n++;heads[x.S.g].n++;any++}}
+ for(const x of rows){const ok=w.every(p=>x.full.includes(p))&&!(only&&x.qty===0);x.r.hidden=!ok;x.r.classList.remove('g1','g2');if(ok){if(last&&last.S===x.S){const S=x.S,ty=S.ty&&last.ty!==x.ty;if(ty||S.sz&&last.sz!==x.sz)last.r.classList.add(ty&&S.sz?'g2':'g1')}last=x;x.S.n++;heads[x.S.g].n++;any++}}
  secs.forEach(s=>s.sec.hidden=!s.n);for(const g in heads)heads[g].box.hidden=!heads[g].n;$('none').hidden=!!any}
 function fresh(){if(!when){if(failed)$('fresh').textContent='Stock could not load. Please call to confirm.';return}
  const m=Math.max(0,Math.round((Date.now()-when)/6e4));$('fresh').textContent='Stock updated '+(m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':when.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))}
