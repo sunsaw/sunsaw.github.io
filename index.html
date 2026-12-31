@@ -20,14 +20,14 @@ a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style></head><body>
 <style>
 header .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding-block:16px}
-header img{height:46px;width:auto;display:block;background:#fff;border-radius:4px;padding:3px}
+header img{height:clamp(60px,7vw,80px);width:auto;display:block;background:#fff;border-radius:4px;padding:3px}
 header p{margin:0;font-size:15px;color:var(--mute)}header p a{color:var(--ink);font-weight:600;white-space:nowrap}
 .top{background:#c8201a;color:#fff}.top .w{padding-block:30px;display:flex;flex-wrap:wrap;gap:18px 40px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(34px,6vw,52px);font-weight:800}.top p{margin:8px 0 0;max-width:56ch}
 #fresh{font-weight:600;font-size:15px;margin:0}
 </style>
 <header><div class="w"><img src="img/logo.png" alt="Sunsaw Industrial" width="222" height="60"><p>Orders: <a href="mailto:young@sunsawindustrial.com">young@sunsawindustrial.com</a> or <a href="tel:+17034010339">703-401-0339</a></p></div></header>
-<div class="top"><div class="w"><div><h1>Diamond tools in stock in Virginia</h1><p>Please include the item code with your order. If you don’t see what you need, or want high-resolution photos, contact us.</p></div><p id="fresh" role="status">Loading stock…</p></div></div>
+<div class="top"><div class="w"><div><h1>Sunsaw diamond tools in stock in Virginia</h1><p>Please include the item code with your order. If you don’t see what you need, or want high-resolution photos, contact us.</p></div><p id="fresh" role="status">Loading stock…</p></div></div>
 <style>
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}.bar .w{padding-block:12px;display:grid;gap:10px}
 .r{display:flex;gap:14px;align-items:center;flex-wrap:wrap}#q{flex:1 1 180px;height:46px;font:inherit;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
@@ -45,7 +45,7 @@ td:first-child{font-weight:600}th:last-child,td:last-child{text-align:end;paddin
 .o td{color:var(--mute)}.o td:first-child{color:var(--ink)}.o .qty{color:var(--red);font-weight:700;font-size:15px}.sale{background:#c8201a;color:#fff;font-size:13px;padding:1px 6px;border-radius:3px;margin-left:7px;font-weight:600}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 14px;font-size:14px;margin:14px 0 0}dt{color:var(--mute)}dd{margin:0}
 tr.g1 td{border-bottom:2px solid var(--ink)}tr.g2 td{border-bottom:4px solid var(--ink)}
-#none{padding:40px 0}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute)}[hidden]{display:none!important}
+#none{padding:40px 0}footer{padding:36px 0 44px;text-align:center;border-top:1px solid var(--line);color:var(--mute)}footer img{height:64px;width:auto;display:block;margin:0 auto 14px;background:#fff;border-radius:4px;padding:3px}[hidden]{display:none!important}
 @media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}.ph{flex-direction:row}.ph img{width:130px;max-height:130px}table{font-size:14px}th,td{padding-right:10px}h2{font-size:34px}}
 @media(max-width:700px){table,thead,tbody{display:block}tr{display:flex;flex-wrap:wrap;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}tr::before{content:"";flex:0 0 100%;order:4}
 th,td{padding:0;border:0;white-space:normal}td:first-child,th:first-child{position:static;order:1;flex:1 1 0;font-size:16px}
@@ -54,7 +54,7 @@ tr.g1 td,tr.g2 td{border:0}tr.g1{border-bottom:2px solid var(--ink)}tr.g2{border
 .sp{order:5;font-size:14px;color:var(--mute)}td.sp{color:var(--ink)}.o td.sp{color:var(--mute)}.sp+.sp::before{content:"\00b7";color:var(--mute);margin:0 6px}th.sp{font-size:13px}th:first-child{font-size:13px}}
 </style>
 <main class="w" id="list"></main><p class="w" id="none" hidden>No matching items. Try a shorter code, or call 703-401-0339.</p>
-<footer><div class="w">Thank you for your business! Factory: <a href="https://www.diasaw.com">www.diasaw.com</a></div></footer>
+<footer><div class="w"><img src="img/logo.png" alt="Sunsaw Industrial" width="222" height="60" loading="lazy">Thank you for your business! Factory: <a href="https://www.diasaw.com">www.diasaw.com</a></div></footer>
 <script>{
 const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const norm=s=>s.replace(/\s+/g,'').toUpperCase(),loose=s=>s.toLowerCase().replace(/[^a-z0-9.]/g,'');
